@@ -2,6 +2,14 @@
 
 用 Manim Community 做中文数学科普动画。先设计观众能从画面看出哪一步，再写分镜、渲染、配音和验收。技能名为 [`3b1b-math-explainer`](skills/3b1b-math-explainer/SKILL.md)。
 
+## 周长不变，为什么会少四格？
+
+![缺口缩小时，面积图的竖差也在减小](docs/area-loss.gif)
+
+从 4×4 变成 5×3，面积少 1。变成 6×2，面积会少多少？先数左上方金条旁边的空格，再看右图同一底边处的红段。两个读数都从 4 回到 1，再回到 0。
+
+[98.43 秒完整场景源码](skills/3b1b-math-explainer/assets/area_loss.py) · [第二阶段改版实测](docs/research/phase-02/README.md) · [同一个量的两种画法](skills/3b1b-math-explainer/references/paired-views.md)
+
 ## 周长不变，为什么少了一格？
 
 ![把长方形右侧一条绕角旋转再平移，上方出现正方形缺口](docs/cut.gif)
@@ -47,7 +55,7 @@ python skills/3b1b-math-explainer/scripts/review_sequence.py media/videos/perime
 python -m unittest discover -s tests -v
 ```
 
-两部示例可静音独立渲染。图示 GIF 取自实际渲染的片段。中文短测试需另选已安装的中文字体。声音合成服务由使用者选择，仓库仅含离线字幕与检查工具，不含配音、商业字体或凭据。
+以上示例可静音独立渲染。重讲版还需已安装的中文字体，[渲染和回看命令](docs/research/phase-02/README.md)附在试验记录里。图示 GIF 取自实际渲染的片段。声音合成服务由使用者选择，仓库仅含离线字幕与检查工具，不含配音、商业字体或凭据。
 
 | 要做的事 | 入口 |
 |---|---|

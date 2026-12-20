@@ -11,6 +11,7 @@ python -m manim -qm --disable_caching --media_dir media phase.py Phase
 
 | 选用资产 | 依赖与用途 |
 |---|---|
+| [area_loss.py](../assets/area_loss.py) | 独立。Cairo 渲染 `Perimeter`，需要文件中列出的任一中文字体。`state` 控制剪拼，`draw_frame` 按分镜帧号重建画面。[读图与退化检查](paired-views.md) |
 | [perimeter.py](../assets/perimeter.py) | 独立。`until` 按绝对时间安排关键帧，以 30 fps 为分镜基准，输出帧率另算。移动后修正所有关联点 |
 | [phase.py](../assets/phase.py) | 独立。`state` 返回接点与末端。示范反向重合、零向量退化和同一状态的轨迹半径 |
 | [割线试镜](../assets/tangent/scene.py) | 整个 tangent 目录一起复制。先运行 [model.py](../assets/tangent/model.py)，再渲染 scene.py 中的 TwoSides。预设字体 KaiTi，可改为已安装的中文字体。静音满幅构图，加字幕前重新取景 |
