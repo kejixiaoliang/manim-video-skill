@@ -2,6 +2,14 @@
 
 用 Manim Community 做中文数学科普动画。先设计观众能从画面看出哪一步，再写分镜、渲染、配音和验收。技能名为 [`3b1b-math-explainer`](skills/3b1b-math-explainer/SKILL.md)。
 
+## 多十六根箭头，笔尖为什么反而退了一步？
+
+![轮廓上的金色笔尖转过尾翼，镜头跟随它推近](docs/fourier-pen.gif)
+
+把同一条火箭轮廓交给傅里叶变换。保留最长的 9 根箭头，再增加到 25 根，整圈误差减小，顶点的偏差却变大了。镜头先跟着笔尖走，再固定目标测量那一步。
+
+[第三阶段成片与同声对照](docs/research/phase-03/README.md) · [独立场景](skills/3b1b-math-explainer/assets/fourier_pen.py) · [运镜与口播](skills/3b1b-math-explainer/references/camera-and-voice.md)
+
 ## 周长不变，为什么会少四格？
 
 ![缺口缩小时，面积图的竖差也在减小](docs/area-loss.gif)

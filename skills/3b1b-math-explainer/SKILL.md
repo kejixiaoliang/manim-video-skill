@@ -2,7 +2,7 @@
 name: 3b1b-math-explainer
 description: Design, implement, and critique original Manim Community math, science and code explainers. 用于中文数学科普动画、3Blue1Brown 式数学直觉、旧片重剪、分镜与成片验收，尤其是画面像翻页、动了却没讲懂、公式与图脱节或风格不协调时。
 metadata:
-  version: "15.0.0"
+  version: "16.0.0"
 ---
 
 # 让观众看出下一步
@@ -23,12 +23,15 @@ metadata:
 - 有声音时按 [旁白与字幕](references/captions.md) 处理。以同一份口播原文和实际音频时间为准。中文旁白字幕一行、同字体字号位置、下方单独阅读区。未接入已选语音时说明缺项，不擅自换音色。纯视觉任务无需引入 TTS。
 - 交付前按 [成片检查](references/review.md) 审查**最后编码的文件**。记录一处最可能误读的动作、时间、改前问题、改后可见证据和未核实项。静帧、脚本分数和解码成功各自只能证明一部分。只交分镜时标明尚未渲染。
 
+需要推近或跟随时，先区分「看运动」与「比差别」。前者让目标在屏幕中留得住，后者固定基准和比例再换输入。提问后回看揭晓前一帧，特别检查虚线、旧位置和读数有没有提前泄题。见[运镜与口播](references/camera-and-voice.md)。
+
 ## 选一个相关示例
 
 | 当前难点 | 读哪一段 |
 |---|---|
 | 两张图都对，观众仍需自己猜它们的关系 | [同一量的两种表示](references/paired-views.md) 与 [固定周长重讲](assets/area_loss.py)。把同一面积差分别量给人看，换输入后再收回参照 |
 | 观察现象后怎样给出理由 | [固定周长](assets/perimeter.py) 从同一宽度产生面积轨迹，转入剪拼，最后回到开场候选 |
+| 全景看不清，特写又容易丢位置 | [傅里叶描图](assets/fourier_pen.py) 先跟随笔尖，再锁住尖角，用同一输入比较两次读数 |
 | 一直在转，看不出差别 | [相位](assets/phase.py) 轮流固定相位差和整体朝向，让合向量收缩到零 |
 | 从左右两边检验一个极限 | [割线与切线](assets/tangent/scene.py) 暂不写公式，保留第一次的方向，换一侧再试 |
 | 证明时怎样维持相同长度 | [反射](assets/reflection_demo.py) 先带着参照旋转，再沿约束寻找最短点 |
