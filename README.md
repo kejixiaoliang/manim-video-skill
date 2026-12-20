@@ -2,6 +2,14 @@
 
 用 Manim Community 做中文数学科普动画。先设计观众能从画面看出哪一步，再写分镜、渲染、配音和验收。技能名为 [`3b1b-math-explainer`](skills/3b1b-math-explainer/SKILL.md)。
 
+## 两颗球擦肩而过，夹在中间的那只呢？
+
+![同一个时刻的双摆逐渐散开](docs/pendulum.gif)
+
+先给一张看不出速度的照片，再让两个相邻的起点单独跑一遍。201 只双摆共享一个时钟，每只都有自己的初始角。看看它们松手十五秒半以后分别在哪边。
+
+[第四阶段成片对照](docs/research/phase-04/README.md) · [双摆场景](skills/3b1b-math-explainer/assets/pendulum/README.md) · [导演与声音](skills/3b1b-math-explainer/references/long-form-direction.md)
+
 ## 多十六根箭头，笔尖为什么反而退了一步？
 
 ![轮廓上的金色笔尖转过尾翼，镜头跟随它推近](docs/fourier-pen.gif)
