@@ -16,6 +16,10 @@
 
 固定夹角一起转，合向量的长度不变。再固定第一个箭头，单独改变夹角。到 180° 时，两支箭头仍可一起转，合向量却一直为零。[相位示例源码](skills/3b1b-math-explainer/assets/phase.py)
 
+## 成片研究
+
+[第一阶段研究报告](docs/research/phase-01/README.md)收录七部 3Blue1Brown 影片的 162 个讲解单元，可从时间点回看原片并对读源码。[八组作品对照](docs/research/phase-01/05-gaps.md)记录已有的好动作、具体差距和下一次试验。[研究档案与管理约定](docs/research/README.md)
+
 ## 使用
 
 将 `skills/3b1b-math-explainer` 整个目录放入支持 Agent Skills 的客户端技能目录。Codex 也可在克隆后的项目中直接指定入口。无需复制其他项目或设置语音密钥。
