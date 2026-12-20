@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manim 数学直觉动画"
+  short_description: "用 Manim 设计数学科普分镜、制作连续动画并审查实际成片"
+  default_prompt: "用 $3b1b-math-explainer 把这个问题做成能看懂关键变化的 Manim 科普动画。"
